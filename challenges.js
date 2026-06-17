@@ -18,7 +18,9 @@
 
 // ✍️ Solve it here ✍️
 
-
+function greetUser(name){
+   return `Hello, ${name}`
+}
 
 
 /* ------------------------------------------------------------
@@ -33,7 +35,9 @@
 
 // ✍️ Solve it here ✍️
 
-
+function calculateTip(bill, tipPercent){
+   return bill * (tipPercent / 100)
+}
 
 
 /* ------------------------------------------------------------
@@ -48,7 +52,9 @@
 
 // ✍️ Solve it here ✍️
 
-
+function celsiusToFahrenheit(c){
+   return (c * 9) / 5 + 32
+}
 
 
 /* ------------------------------------------------------------
@@ -63,7 +69,9 @@
 
 // ✍️ Solve it here ✍️
 
-
+function isAdult(age){
+   return age >= 18 ? true : false
+}
 
 
 /* ------------------------------------------------------------
